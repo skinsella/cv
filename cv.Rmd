@@ -32,7 +32,7 @@ header-includes:
 
 # Employment Experience
 
--   Economic Advisor to An Tánaiste and the Minister for Finance, 07/2024 -
+-   Economic Advisor to An Tánaiste and the Minister for Finance, 07/2024 - 1/2027
 -   University of Limerick, Full Professor of Economics, 01/2022-
     -   Professor, 06/2018 - 12/2021,
     -   Associate Professor A, 06/2013 - 05/2018,
@@ -54,9 +54,8 @@ header-includes:
 
 # Honours and Awards
 
--   Smurfit Business Journalist of the Year 2018: Winner as Economic Commentator and Business Analyst.
--   Miriam Hederman O'Brien Prize for Fiscal Policy, 2017.
--   Smurfit Business Journalist of the Year 2016: Winner as Economic Commentator and Business Analyst.
+-   Smurfit Business Journalist of the Year 2016 and 2018: Winner as Economic Commentator and Business Analyst.
+-   Miriam Hederman O'Brien Prize for Fiscal Policy, 2017, 2026.
 -   UL Excellence in Research Award, 2015.
 -   [JCI](http://www.irishexaminer.com/ireland/young-guns-recognised-for-their-achievements-157692.html) Outstanding Young Person of the Year Award for academic achievement,
     2011.
