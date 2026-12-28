@@ -75,8 +75,8 @@ header-includes:
 
 ## Articles in Journals
 
-1.  McMahon, M., Denny, E., Kinsella, S. (2026), [Intangible Capital, Digitalisation and Scale: Evidence and Interactions in Firm-level Production and Competition Dynamics](https://doi.org/10.1016/j.ribaf.2026.103326), *Research in International Business and Finance*, 103326.
-2.  McMahon, M., Denny, E., Kinsella, S. (2025), [Intangible Income Shifting: The impact of digitalisation on falling corporate tax rates](https://doi.org/10.1007/s10797-025-09883-y), *International Tax and Public Finance*, 1-31.
+1.  McMahon, M., Doyle, E., Kinsella, S. (2026), [Intangible Capital, Digitalisation and Scale: Evidence and Interactions in Firm-level Production and Competition Dynamics](https://doi.org/10.1016/j.ribaf.2026.103326), *Research in International Business and Finance*, 103326.
+2.  McMahon, M., Doyle, E., Kinsella, S. (2025), [Intangible Income Shifting: The impact of digitalisation on falling corporate tax rates](https://doi.org/10.1007/s10797-025-09883-y), *International Tax and Public Finance*, 1-31.
 3.  Landman, M., Ojanperä, S., Kinsella, S., & O'Clery, N. (2023). [The role of relatedness and strategic linkages between domestic and MNE sectors in regional branching and resilience](https://doi.org/10.1007/s10961-022-09930-4) .*Journal of Technology Transfer*. Vol 48, pages 515--559.
 4.  Farrell,C.A., Coleman, L, Norton, D., Kelly‐Quinn,M, Kinsella, S., Obst, C., Eigenraam, M., O'Donoghue, C., Sheehy, I., Smith, J., Stout, J. (2022) [Applying ecosystem accounting to develop a risk register for peatlands and inform restoration targets at catchment scale: a case study from the European region.](https://doi.org/10.1111/rec.13632) *Restoration Ecology*, e13632.
 5.  O'Clery, N. and Kinsella, S. (2022) [Modular structure in labour networks reveals skill basins](https://doi.org/10.1016/j.respol.2022.104486), *Research Policy*. Volume 51, Issue 5, 104486.
