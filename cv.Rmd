@@ -26,7 +26,7 @@ header-includes:
 
 Stephen Kinsella is Full Professor of Economics at the University of Limerick. He works on the Irish economy, public finance and the models we use to understand both, and his research has appeared in journals including the *Journal of Economic Dynamics and Control*, *Research Policy* and the *Cambridge Journal of Economics*.
 
-From July 2024 to December 2026 he was Economic Advisor to Simon Harris, first as Taoiseach and then as Tánaiste and Minister for Finance. He has also been Head of the Department of Economics at Limerick, and chaired the external advisory board of the Irish Government Economic Evaluation Service.
+From July 2024 to December 2025 he was Economic Advisor to Simon Harris, first as Taoiseach and then as Tánaiste and Minister for Finance. He has also been Head of the Department of Economics at Limerick, and chaired the external advisory board of the Irish Government Economic Evaluation Service.
 
 # Education
 
@@ -38,7 +38,7 @@ From July 2024 to December 2026 he was Economic Advisor to Simon Harris, first a
 
 # Employment Experience
 
--   Economic Advisor to An Tánaiste and the Minister for Finance, 07/2024 - 12/2026
+-   Economic Advisor to An Tánaiste and the Minister for Finance, 07/2024 - 12/2025
 -   University of Limerick, Full Professor of Economics, 01/2022-
     -   Professor, 06/2018 - 12/2021,
     -   Associate Professor A, 06/2013 - 05/2018,
