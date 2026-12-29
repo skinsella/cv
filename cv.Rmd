@@ -22,6 +22,12 @@ header-includes:
   - \newcounter{none}
 ---
 
+# Profile
+
+Stephen Kinsella is Full Professor of Economics at the University of Limerick. He works on the Irish economy, public finance and the models we use to understand both, and his research has appeared in journals including the *Journal of Economic Dynamics and Control*, *Research Policy* and the *Cambridge Journal of Economics*.
+
+From July 2024 to December 2026 he was Economic Advisor to Simon Harris, first as Taoiseach and then as Tánaiste and Minister for Finance. He has also been Head of the Department of Economics at Limerick, and chaired the external advisory board of the Irish Government Economic Evaluation Service.
+
 # Education
 
 -   Ph.D, New School for Social Research, New York, 2011.
@@ -99,7 +105,7 @@ header-includes:
     (2017) [Corrigendum to "Agent based-stock flow consistent macroeconomics: Towards a benchmark model](https://www.sciencedirect.com/science/article/pii/S0165188917301422)"[Journal of Economic Dynamics and Control, 69 (2016) 375--408], *Journal of Economic Dynamics and Control* 82(4), p. 176.
 22. Fasianos, Apostolos, Raza, Hamid, and Kinsella, Stephen, (2017), [Exploring the Link between Household Debt and Income Inequality: An Asymmetric Approach](https://doi.org/10.1080/13504851.2016.1197360), *Applied Economics Letters*, 24(6), 404--409.
 23. Schneider, Markus, Kinsella, Stephen and Godin, Antoine, (2016), [Changes in the Profile of Inequality across Europe since 2005: Austerity and Redistribution](https://doi.org/10.4337/ejeep.2016.03.08), *European Journal of Economics and Economic Policies: Intervention*, 13(3), 354--374.
-24. Xiong, Hang, Kinsella, Stephen and Payne, Diane (2016), [The Self-Enforcing Agreement in Cooperative Teams: An Agent-Based Modelling Approach](https://doi.org/10.1186/s40294-016-0033-8), Complex Adaptive Systems Modeling 4(1), 1 - 19.
+24. Xiong, Hang, Kinsella, Stephen and Payne, Diane (2016), [The Self-Enforcing Agreement in Cooperative Teams: An Agent-Based Modelling Approach](https://doi.org/10.1186/s40294-016-0033-8), *Complex Adaptive Systems Modeling*, 4(1), 21.
 25. Raza, Hamid, Gudmundsson, Bjorn, Kinsella, Stephen, and Zoega, Gylfi, (2016), [Two thorns of experience: financialisation in Iceland and Ireland](https://doi.org/10.1080/02692171.2016.1208739), *International Review of Applied Economics*, 30(6), 771 - 789.
 26. Caiani, Alessandro and Godin, Antoine and Caverzasi, Eugenio and Gallegati, Mauro and Kinsella, Stephen and Stiglitz, Joseph E.,
     (2016) [Agent Based-Stock Flow Consistent Macroeconomics: Towards a Benchmark Model](https://doi.org/10.1016/j.jedc.2016.06.001), *Journal of Economic Dynamics and Control*, Volume 69, 375-408.
@@ -110,24 +116,24 @@ header-includes:
 31. Kinsella, S. (2014) [Post-bailout Ireland as the Poster Child for Austerity](http://www.cesifo-group.de/DocDL/forum2-14-focus4.pdf), *CESifo Forum* 15 (2), 20-25.
 32. Kinsella, S. (2014) [Introduction to the special issue: What causes credit booms?](https://doi.org/10.1016/j.ribaf.2012.12.001) *Research in International Business and Finance*. Volume 30(1), 310--311.
 33. O'Connor, T., Kinsella, S., O'Sullivan, KPV, (2014), [Legal Protection of Investors, Corporate Governance, and Investable Premia in Emerging Markets](https://doi.org/10.1016/j.iref.2013.07.003), *International Review of Economics and Finance.* 29(1), 426-439..
-34. Mullins, M., O'Regan, P, Kinsella, S, O'Regan, K. (2013) [Accounting for Intangibles, the issue of memory in the philosophy of Bergson](https://doi.org/10.5840/pom201312318) *Philosophy of Management*, 12(3), 49-63.
+34. Mullins, M., O'Regan, P, Kinsella, S, O'Regan, K. (2013) [Accounting for Intangibles, the issue of memory in the philosophy of Bergson](https://doi.org/10.5840/pom201312318) *Philosophy of Management*, 12(3), 49-64.
 35. Godin, A. and Kinsella, S. (2013) Production Functions at the Business End: The Case of the Fiscal Compact, *Global & Local Economic Review* 17(1), 153-181.
 36. Kinsella. S (2013) [Was the Celtic Tiger Profit Led or Wage Led?](https://doi.org/10.1080/09538259.2013.837324) *Review of Political Economy*, 25(4), pp. 572--585.
-37. Healy DA, Aziz A, Wong M, Clarke Moloney M, Coffey JC, Grace PA, Kinsella S, Walsh SR, (2013) [A descriptive cost analysis study of cases of right iliac fossa pain](https://doi.org/10.1016/j.ijsu.2013.05.001). *International Journal of Surgery*, 11(5), 524-528.
+37. Healy DA, Aziz A, Wong M, Clarke Moloney M, Coffey JC, Grace PA, Kinsella S, Walsh SR, (2013) [A descriptive cost analysis study of cases of right iliac fossa pain](https://doi.org/10.1016/j.ijsu.2013.05.001). *International Journal of Surgery*, 11(7), 524-528.
 38. Kinsella, S. and Tiou-Tagba Aliti, G. (2013) [Modeling moments of crisis: The case of Ireland](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2241593), *Journal of Economic Issues*, 47(2), 561-567.
 39. Kinsella, S. and O'Sullivan, K.P.V (2013) [Financial and Regulatory Failure: The Case of Ireland](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1969887), *Journal of Banking Regulation*,14(1), 1--15.
 40. Kinsella, S. (2012) [Is Ireland really the role model for austerity?](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1929545), *Cambridge Journal of Economics*, 36(1), 223--235.
 41. O'Sullivan, KPV and S. Kinsella (2012) [Chasing shadows: Europe prepares to regulate shadow banking](https://doi.org/10.1057/jbr.2012.8), *Journal of Banking Regulation*, 13(3), 173-177.
 42. Kinsella, S. (2012) ['Blueprint for an Algorithmic Economics'](https://doi.org/10.1142/S1793005712400066), *New Mathematics & Natural Computation*, 8(1), 101-111.
-43. Kinsella, S. and O'Donovan, C. (2011) ['An Experimental Analysis of Irish Electricity Prices'](http://www.sciencedirect.com/science/article/pii/S1040619011002600), *The Electricity Journal* 24(9), 96-105.
+43. O'Donovan, C. and Kinsella, S. (2011) ['An Experimental Analysis of Irish Electricity Auctions'](https://doi.org/10.1016/j.tej.2011.10.008), *The Electricity Journal* 24(9), 96-105.
 44. O'Sullivan, K.P.V. and Kinsella, S. (2011) '[An institutional architecture for meta-risk regulation in Irish banking. Lessons from Anglo Irish Bank's Minsky moment](https://doi.org/10.1057/jbr.2011.13)' *Journal of Banking Regulation*, 12, 342-355.
 45. Watts, M., Powys, L., O'Hora, C., Kinsella, S., Saunders, J., Reid, R., Finucane, P. (2011) '[Acute Medical Assessment Units: an efficient alternative to in-hospital acute medical care](https://pubmed.ncbi.nlm.nih.gov/21465875/)', *Irish Medical Journal*, 104(2), 47-49.
 46. O'Sullivan, K.P.V and Kinsella, S (2011), [Recapitalising European Banks](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1945977), *Financial Regulation International*, 14(8), 1-8 (lead article).
 47. Kinsella, S., Greiff, M., and Nell, E.J. (2011) ['Income Distribution in a Stock-Flow-Consistent Model with Education and Technological Change'](https://doi.org/10.1057/eej.2010.31), *Eastern Economic Journal*, 37, 134-149.
 48. Kinsella, S., (2010) ['Pedagogical Approaches to Theories of Endogenous versus Exogenous Money'](https://doi.org/10.1504/IJPEE.2010.034689), *International Journal of Pluralism and Economics Education*, 1(3), 276-282.
 49. Young, N., Kinsella, S., Raio, C., Nelson, M., Chiricolo, M., Johnson, A., Malcolm, G., Drumheller, B., Sama, A., (2010), ['Economic Impact of Additional Radiographic studies after registered diagnostic medical sonographer-certified emergency physician performed identification of cholecystitis by ultrasound'](https://doi.org/10.1016/j.jemermed.2008.10.016),*Journal of Emergency Medicine*, 38(5), 645-651.
-50. Kinsella, S., Young, N. (2009) ['Ultrasound guided central line placement versus standard landmark technique: some unpleasant arithmetic for the economics of medical innovation'](https://doi.org/10.1111/j.1524-4733.2008.00427.x), *Value in Health*, 12(1), 99-101.
-51. Kinsella, S. (2009), ['Many to One: Using the Mobile Phone to Interact with Large Classes'](https://doi.org/10.1111/j.1467-8535.2008.00888.x). *British Journal of Educational Technology*, 40(5), 959-963.
+50. Kinsella, S., Young, N. (2009) ['Ultrasound guided central line placement versus standard landmark technique: some unpleasant arithmetic for the economics of medical innovation'](https://doi.org/10.1111/j.1524-4733.2008.00427.x), *Value in Health*, 12(1), 98-100.
+51. Kinsella, S. (2009), ['Many to One: Using the Mobile Phone to Interact with Large Classes'](https://doi.org/10.1111/j.1467-8535.2008.00888.x). *British Journal of Educational Technology*, 40(5), 956-958.
 52. Kinsella, S. (2009) ['Preference falsification in teaching'](http://bit.ly/gSAJ5b),*Econ Journal Watch*, 60(3), 352-358.
 53. Kinsella, S. (2008) [Reconciling Newtonian and Simonian Concepts of Space](http://www.ingentaconnect.com/content/imp/chk/2008/00000015/00000002/art00005), *Cybernetics and Human Knowing*, 15(2), 69-74.
 
